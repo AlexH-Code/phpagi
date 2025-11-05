@@ -63,3 +63,5 @@ Support for phpagi is available from the project website.
 
  * https://github.com/welltime/phpagi
 
+Bugs may be reported through the GitHub issue tracker.
+
